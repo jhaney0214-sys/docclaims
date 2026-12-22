@@ -1,0 +1,9 @@
+# LF in the repository and on checkout, on every system.
+* text=auto eol=lf
+
+# Binary, never touched.
+*.png binary
+*.jpg binary
+*.gz binary
+*.zip binary
+*.db binary
